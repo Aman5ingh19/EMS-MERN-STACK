@@ -19,7 +19,7 @@ function App() {
   const [page, setPage] = useState(1);
   const limit = 5;
 
-  const API_URL = "http://localhost:5000/employees";
+  const API_URL = "https://ems-mern-stack.onrender.com";
 
   // FETCH EMPLOYEES with query params
   const getEmployees = async () => {
